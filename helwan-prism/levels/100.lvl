@@ -1,0 +1,24 @@
+name BOSS - The Summit
+tip Everything you learned, and spare parts to fool you.
+time 169
+charge 0.5
+source 300 650 270
+wall 155 350 -45 350
+wall 700 125 825 125
+wall 475 75 725 75
+wall 400 150 575 150
+gate 155 350 245 350 1
+switch 600 550 1
+portal 950 550 200 250
+piece mirror M 325 275 7.5  300 350 135
+piece split M 900 125 22.5  800 350 45
+piece mirror M 100 100 0  800 550 135
+piece mirror M 225 650 135  950 350 45
+piece mirror M 75 425 112.5  200 450 45
+piece prism M 200 175 172.5  400 450 0
+piece mirror M 300 50 82.5  600 250 157.5
+piece mirror M 100 200 22.5  600 650 22.5
+piece mirror M 75 300 127.5
+target 800 250 R
+target 650 450 G
+target 750 650 B

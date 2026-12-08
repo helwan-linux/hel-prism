@@ -1,0 +1,23 @@
+name BOSS - Spectrum
+tip Each colour has its own road.
+time 219
+charge 0.5
+source 450 50 90
+wall 225 150 325 150
+wall 600 400 600 500
+wall 700 325 875 325
+wall 950 475 950 600
+wall 900 475 900 650
+piece mirror M 850 250 30  450 200 45
+piece mirror M 450 275 135  700 200 135
+piece mirror M 875 75 105  700 50 45
+piece mirror M 875 175 150  550 50 135
+piece prism M 950 200 120  550 300 0
+piece mirror M 850 600 105  700 450 67.5
+piece mirror M 200 300 45  700 650 135
+piece mirror M 775 125 52.5  550 550 135
+piece mirror M 825 425 135  400 450 157.5
+piece mirror M 725 275 75  100 450 45
+target 450 650 R
+target 50 550 G
+target 100 300 B

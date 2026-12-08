@@ -1,0 +1,16 @@
+name Silent Labyrinth
+tip Find the path, then wait for the shutters.
+time 127
+charge 1
+source 950 200 180
+wall 725 425 925 425
+wall 500 200 500 325
+wall 125 500 275 500
+wall 600 375 600 525
+shutter 200 95 200 205 0 140 8 45
+shutter 500 595 500 705 0 140 7 180
+piece mirror M 800 475 135  650 200 135
+piece mirror M 150 300 142.5  650 650 135
+piece mirror M 425 400 142.5  350 650 45
+piece mirror M 875 275 67.5  350 150 45
+target 50 150 W

@@ -1,0 +1,20 @@
+name BOSS - The Core
+tip Open the vault, break the light, dodge the shield. All at once.
+time 150
+charge 1.0
+source 50 350 0
+wall 750 225 750 300
+gate 750 300 750 400 1
+wall 750 400 750 475
+switch 500 50 1
+bomb 200 625
+bomb 600 650
+shutter 825 300 825 400 0 130 6 0
+piece split M 100 100 0     200 350 135
+piece mirror M 100 200 90   200 50 135
+piece prism M 100 550 0     400 350 0
+piece mirror M 300 600 0    600 150 157.5
+piece mirror M 400 600 90   600 550 22.5
+target 850 150 R
+target 850 550 B
+target 925 350 G

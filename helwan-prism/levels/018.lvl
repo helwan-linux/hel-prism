@@ -1,0 +1,26 @@
+name Hollow Corridor
+tip Split the beam: every target must shine at once.
+time 239
+charge 0.5
+source 50 350 0
+wall 125 50 125 250
+wall 300 175 400 175
+wall 450 475 450 575
+wall 850 300 850 400
+wall 300 100 400 100
+wall 950 375 950 500
+wall 550 500 650 500
+piece mirror R 200 350 15  200 350 45
+piece mirror R 200 650 150  200 650 45
+piece mirror R 500 650 45  500 650 135
+piece split R 500 450 45  500 450 135
+piece mirror R 800 450 0  800 450 135
+piece mirror R 800 200 90  800 200 135
+piece split R 500 300 165  500 300 45
+piece mirror R 300 300 45  300 300 135
+piece mirror R 300 500 75  300 500 135
+piece mirror R 500 150 30  500 150 135
+piece mirror R 700 150 135  700 150 45
+target 950 200 W
+target 50 500 W
+target 700 650 W

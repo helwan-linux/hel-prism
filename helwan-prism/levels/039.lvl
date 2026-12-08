@@ -1,0 +1,17 @@
+name Amber Compass
+tip Mind the glass: some targets only take one colour.
+time 109
+charge 0.5
+source 150 50 90
+wall 475 50 675 50
+wall 575 550 775 550
+wall 300 50 300 275
+wall 250 125 250 400
+wall 525 650 775 650
+filter 410 225 490 225 B
+piece mirror M 775 400 165  150 500 45
+piece mirror R 850 500 45  850 500 135
+piece mirror M 825 625 52.5  850 150 45
+piece mirror R 450 150 165  450 150 135
+target 450 300 B
+target 150 300 W

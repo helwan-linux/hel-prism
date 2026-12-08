@@ -1,0 +1,23 @@
+name Frozen Crown
+tip Old tricks, welded together.
+time 155
+charge 1
+source 600 650 270
+wall 375 605 375 555
+wall 375 695 375 895
+wall 100 325 250 325
+wall 375 225 375 325
+wall 850 150 850 350
+wall 100 75 375 75
+wall 50 175 50 350
+gate 375 605 375 695 1
+switch 600 400 1
+shutter 395 350 505 350 140 0 5 315
+piece mirror M 75 125 67.5  600 500 45
+piece mirror R 100 500 45  100 500 135
+piece mirror M 900 650 97.5  100 650 45
+piece split R 300 650 30  300 650 135
+piece mirror M 575 275 165  300 400 135
+piece mirror R 450 650 165  450 650 135
+target 450 50 W
+target 800 400 W

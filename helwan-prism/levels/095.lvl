@@ -1,0 +1,22 @@
+name Crimson Mirage
+tip Everything you learned, and spare parts to fool you.
+time 115
+charge 0.5
+source 50 500 0
+wall 800 150 800 375
+wall 50 600 225 600
+wall 575 575 850 575
+wall 900 425 900 600
+wall 225 650 500 650
+wall 275 550 550 550
+wall 525 150 725 150
+piece mirror M 600 100 67.5  650 500 135
+piece mirror M 200 325 37.5  650 250 45
+piece prism M 925 50 172.5  400 250 0
+piece mirror M 750 275 30  250 400 157.5
+piece mirror M 725 375 60  200 50 22.5
+piece mirror M 850 300 165
+piece mirror M 425 125 172.5
+target 100 400 R
+target 100 250 G
+target 50 50 B

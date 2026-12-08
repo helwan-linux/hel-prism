@@ -1,0 +1,16 @@
+name Lonely Harbor
+tip In one ring, out of the other, same direction.
+time 103
+charge 0.5
+source 600 50 90
+wall 100 200 100 350
+wall 925 150 925 400
+wall 725 200 725 450
+wall 400 275 600 275
+wall 650 225 650 350
+portal 50 450 850 550
+piece mirror M 775 75 112.5  600 200 135
+piece mirror R 300 200 30  300 200 135
+piece mirror M 525 325 0  300 450 135
+piece mirror R 200 550 135  200 550 45
+target 200 200 W

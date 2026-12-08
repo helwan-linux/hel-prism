@@ -1,0 +1,30 @@
+name Frozen Mirage
+tip Everything you learned, and spare parts to fool you.
+time 243
+charge 1
+source 50 150 0
+wall 825 275 950 275
+wall 550 600 650 600
+wall 800 125 975 125
+gate 605 275 695 275 1
+switch 250 650 1
+shutter 425 595 425 705 0 140 6 180
+portal 50 450 850 450
+bomb 750 450
+bomb 750 50
+bomb 500 400
+piece mirror M 850 325 0  750 150 45
+piece mirror R 750 300 60  750 300 135
+piece split M 100 550 120  450 300 45
+piece mirror R 450 50 75  450 50 45
+piece mirror M 100 75 45  250 50 135
+piece mirror R 50 300 165  50 300 135
+piece mirror M 875 75 135  850 650 135
+piece split R 500 650 135  500 650 45
+piece mirror M 75 225 52.5  500 500 135
+piece mirror R 650 500 75  650 500 135
+piece mirror M 425 525 142.5  350 650 45
+piece split M 125 375 75
+piece mirror M 950 400 82.5
+target 650 50 W
+target 350 450 W

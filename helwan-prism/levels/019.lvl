@@ -1,0 +1,21 @@
+name Crimson Corridor
+tip Split the beam: every target must shine at once.
+time 221
+charge 0.5
+source 950 500 180
+wall 825 575 950 575
+wall 125 600 375 600
+wall 875 150 875 275
+piece mirror M 775 625 150  800 500 45
+piece mirror R 800 200 150  800 200 45
+piece mirror M 950 250 142.5  50 200 135
+piece mirror R 50 500 105  50 500 45
+piece split M 800 75 120  350 500 135
+piece mirror R 350 50 150  350 50 45
+piece split M 625 275 52.5  550 500 135
+piece mirror R 550 300 0  550 300 45
+piece mirror M 175 375 135  700 500 135
+piece mirror R 700 350 90  700 350 135
+target 200 50 W
+target 200 300 W
+target 900 350 W

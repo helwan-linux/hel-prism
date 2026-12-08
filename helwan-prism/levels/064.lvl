@@ -1,0 +1,13 @@
+name Crimson Harbor
+tip In one ring, out of the other, same direction.
+time 85
+charge 0.5
+source 950 300 180
+wall 525 425 725 425
+wall 350 100 350 200
+wall 475 200 475 450
+portal 100 50 400 350
+piece mirror M 525 475 60  750 300 45
+piece mirror R 750 50 120  750 50 45
+piece mirror M 400 250 97.5  200 350 135
+target 200 500 W

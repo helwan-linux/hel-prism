@@ -1,0 +1,17 @@
+name Silent Crown
+tip Old tricks, welded together.
+time 81
+charge 0.5
+source 200 50 90
+wall 50 425 50 550
+wall 75 325 175 325
+wall 625 550 725 550
+wall 900 375 900 650
+wall 500 100 500 200
+wall 275 500 275 650
+filter 775 10 775 90 G
+portal 50 100 600 450
+piece mirror M 150 575 90  200 250 135
+piece mirror M 750 200 22.5  50 250 45
+piece mirror M 400 525 7.5  600 50 135
+target 950 50 G

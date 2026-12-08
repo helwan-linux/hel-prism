@@ -1,0 +1,20 @@
+name Broken Lantern
+tip One careless turn and it blows.
+time 105
+charge 0.5
+source 50 500 0
+wall 575 400 850 400
+wall 475 450 475 550
+wall 750 125 750 225
+bomb 250 350
+bomb 600 350
+bomb 150 200
+bomb 800 250
+bomb 700 100
+bomb 850 650
+bomb 750 350
+piece mirror R 400 500 30  400 500 135
+piece mirror R 400 200 75  400 200 135
+piece mirror R 600 200 105  600 200 135
+piece mirror R 600 50 120  600 50 45
+target 450 50 W

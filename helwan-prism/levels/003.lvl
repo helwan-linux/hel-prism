@@ -1,0 +1,11 @@
+name Two Birds
+tip One beam, two targets. The dashed mirror reflects AND passes.
+time 100
+source 50 350 0
+wall 700 200 700 500
+piece split M 200 600 0     300 350 135
+piece mirror M 150 150 0    300 100 135
+piece mirror M 450 600 90   550 350 45
+piece mirror M 800 350 0    550 600 45
+target 900 100 W
+target 900 600 W

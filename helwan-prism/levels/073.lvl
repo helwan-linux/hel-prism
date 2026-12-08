@@ -1,0 +1,18 @@
+name Lonely Needle
+tip Feed the switch and keep the beam going.
+time 119
+charge 0.5
+source 50 600 0
+wall 375 255 375 55
+wall 375 345 375 395
+wall 675 100 950 100
+wall 725 150 900 150
+wall 175 375 300 375
+gate 375 255 375 345 1
+switch 200 450 1
+piece mirror R 750 600 45  750 600 135
+piece mirror R 750 300 90  750 300 45
+piece split R 500 300 45  500 300 135
+piece mirror R 500 450 90  500 450 135
+piece mirror R 250 300 75  250 300 45
+target 250 100 W

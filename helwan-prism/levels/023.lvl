@@ -1,0 +1,16 @@
+name Silent Orchard
+tip Each colour has its own road.
+time 129
+charge 0.5
+source 50 350 0
+wall 175 100 425 100
+wall 450 300 575 300
+wall 250 225 525 225
+piece mirror R 800 350 105  800 350 45
+piece mirror R 800 500 30  800 500 135
+piece prism M 300 650 30  350 500 0
+piece mirror R 200 650 67.5  200 650 157.5
+piece mirror R 50 200 157.5  50 200 67.5
+target 50 650 R
+target 150 500 G
+target 50 50 B

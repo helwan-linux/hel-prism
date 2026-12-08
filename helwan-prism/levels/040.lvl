@@ -1,0 +1,18 @@
+name BOSS - Stained Glass
+tip Mind the glass: some targets only take one colour.
+time 109
+charge 0.5
+source 800 650 270
+wall 450 450 675 450
+wall 225 425 225 675
+wall 325 475 325 575
+wall 75 525 75 675
+wall 725 475 725 575
+wall 100 350 300 350
+filter 910 275 990 275 G
+piece mirror M 625 75 45  800 150 45
+piece mirror M 875 125 97.5  550 150 135
+piece mirror M 400 500 37.5  550 350 45
+piece mirror M 925 450 97.5  950 350 135
+target 950 200 G
+target 700 150 W

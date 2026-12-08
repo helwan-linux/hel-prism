@@ -1,0 +1,22 @@
+name Amber Lantern
+tip One careless turn and it blows.
+time 87
+charge 0.5
+source 50 550 0
+wall 950 100 950 200
+wall 275 250 400 250
+wall 100 225 200 225
+wall 450 175 575 175
+wall 250 625 475 625
+wall 725 500 725 600
+bomb 400 300
+bomb 400 400
+bomb 900 150
+bomb 900 50
+bomb 900 300
+bomb 250 150
+bomb 650 650
+piece mirror M 525 275 90  650 550 135
+piece mirror R 650 150 60  650 150 135
+piece mirror M 475 425 67.5  800 150 45
+target 800 550 W

@@ -1,0 +1,20 @@
+name Amber Orchard
+tip Each colour has its own road.
+time 129
+charge 0.5
+source 150 50 90
+wall 950 350 950 550
+wall 750 200 750 350
+wall 225 350 225 600
+wall 600 300 600 425
+wall 675 375 675 500
+wall 800 375 800 525
+wall 875 100 875 375
+piece mirror M 600 250 60  150 200 45
+piece mirror R 450 200 135  450 200 45
+piece prism M 275 300 60  450 450 0
+piece mirror R 650 650 67.5  650 650 22.5
+piece mirror M 175 550 52.5  250 650 157.5
+target 850 650 R
+target 450 650 G
+target 100 650 B

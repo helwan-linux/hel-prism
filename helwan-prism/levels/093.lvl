@@ -1,0 +1,24 @@
+name Broken Mirage
+tip Everything you learned, and spare parts to fool you.
+time 115
+charge 0.5
+source 750 50 90
+wall 305 575 105 575
+wall 395 575 595 575
+wall 825 475 925 475
+wall 425 50 425 225
+wall 50 500 50 675
+wall 100 225 375 225
+wall 225 425 500 425
+filter 725 310 725 390 G
+gate 305 575 395 575 1
+switch 950 200 1
+portal 350 650 500 100
+piece mirror R 750 500 0  750 500 135
+piece split R 600 500 90  600 500 45
+piece mirror R 600 200 30  600 200 135
+piece mirror R 350 500 0  350 500 135
+piece mirror R 500 350 120  500 350 45
+piece mirror M 100 100 150
+piece mirror M 675 125 105
+target 950 350 G

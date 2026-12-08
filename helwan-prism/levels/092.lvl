@@ -1,0 +1,23 @@
+name Silent Mirage
+tip Everything you learned, and spare parts to fool you.
+time 115
+charge 0.5
+source 500 50 90
+wall 300 275 300 425
+wall 100 475 300 475
+wall 250 50 400 50
+wall 925 350 925 475
+portal 800 650 400 550
+bomb 600 400
+bomb 150 300
+bomb 950 550
+piece mirror M 250 600 67.5  500 650 45
+piece mirror R 800 550 15  800 550 135
+piece prism M 125 100 150  800 400 0
+piece mirror R 600 200 127.5  600 200 22.5
+piece mirror M 125 525 15  950 250 112.5
+piece mirror M 700 450 60
+piece split M 725 150 127.5
+target 300 200 R
+target 800 100 G
+target 950 100 B

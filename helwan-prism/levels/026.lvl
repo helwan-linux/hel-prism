@@ -1,0 +1,20 @@
+name Crimson Orchard
+tip Each colour has its own road.
+time 147
+charge 0.5
+source 150 650 270
+wall 75 125 75 325
+wall 200 250 200 500
+wall 475 150 475 325
+wall 600 650 800 650
+wall 625 325 775 325
+wall 775 75 950 75
+piece mirror M 50 550 157.5  150 200 135
+piece mirror R 300 200 15  300 200 45
+piece mirror M 325 525 52.5  300 400 45
+piece prism M 450 500 165  450 400 0
+piece mirror M 700 475 90  650 200 157.5
+piece mirror R 600 550 52.5  600 550 22.5
+target 800 200 R
+target 850 400 G
+target 950 550 B

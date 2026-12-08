@@ -1,0 +1,16 @@
+name Do Not Touch
+tip Everything is bolted. One careless turn and it blows.
+time 75
+source 50 350 0
+bomb 250 100
+bomb 700 600
+bomb 400 150
+bomb 925 150
+bomb 550 675
+wall 675 250 675 525
+piece mirror R 250 350 0    250 350 45
+piece mirror R 250 600 90   250 600 45
+piece mirror R 550 600 0    550 600 135
+piece mirror R 550 150 90   550 150 135
+piece mirror R 800 150 0    800 150 45
+target 800 500 W

@@ -1,0 +1,23 @@
+name BOSS - Vaults
+tip Feed the switch and keep the beam going.
+time 173
+charge 0.5
+source 950 300 180
+wall 55 225 -145 225
+wall 145 225 245 225
+wall 725 50 725 225
+wall 775 225 975 225
+wall 525 175 525 350
+wall 225 625 500 625
+wall 650 450 650 650
+gate 55 225 145 225 1
+switch 600 250 1
+piece mirror M 50 500 90  800 300 135
+piece mirror M 425 500 82.5  800 650 45
+piece mirror M 700 475 82.5  950 650 135
+piece mirror M 125 625 97.5  950 400 45
+piece split M 200 175 30  300 400 45
+piece mirror M 50 625 142.5  300 100 135
+piece mirror M 325 500 45  600 100 45
+piece mirror M 175 325 112.5  100 400 45
+target 100 50 W

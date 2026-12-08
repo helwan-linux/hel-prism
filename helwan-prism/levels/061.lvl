@@ -1,0 +1,15 @@
+name Silent Harbor
+tip In one ring, out of the other, same direction.
+time 85
+charge 0.5
+source 950 450 180
+wall 875 200 875 300
+wall 825 300 825 400
+wall 625 125 875 125
+wall 375 425 375 525
+wall 250 75 400 75
+portal 50 600 400 350
+piece mirror M 50 225 120  450 450 135
+piece mirror M 675 75 157.5  450 600 135
+piece mirror M 50 325 30  150 350 135
+target 150 500 W

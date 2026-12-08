@@ -1,0 +1,20 @@
+name Lonely Orchard
+tip Each colour has its own road.
+time 201
+charge 0.5
+source 50 450 0
+wall 200 50 350 50
+wall 675 350 675 475
+wall 225 650 350 650
+piece mirror R 200 450 75  200 450 45
+piece mirror R 200 600 135  200 600 45
+piece mirror R 500 600 60  500 600 135
+piece prism M 300 150 112.5  500 400 0
+piece mirror R 350 250 172.5  350 250 22.5
+piece mirror R 50 250 0  50 250 45
+piece mirror R 500 100 60  500 100 135
+piece mirror R 650 250 7.5  650 250 157.5
+piece mirror R 800 250 15  800 250 45
+target 50 50 R
+target 700 100 G
+target 800 600 B

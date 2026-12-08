@@ -1,0 +1,17 @@
+name Hollow Harbor
+tip In one ring, out of the other, same direction.
+time 85
+charge 0.5
+source 200 650 270
+wall 675 200 825 200
+wall 50 200 200 200
+wall 675 350 775 350
+wall 100 250 275 250
+wall 275 600 425 600
+wall 150 50 375 50
+wall 600 275 700 275
+portal 50 600 400 200
+piece mirror R 200 350 15  200 350 45
+piece mirror R 50 350 45  50 350 135
+piece mirror R 400 400 150  400 400 45
+target 550 400 W

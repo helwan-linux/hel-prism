@@ -1,0 +1,21 @@
+name Broken Needle
+tip Feed the switch and keep the beam going.
+time 155
+charge 0.5
+source 50 150 0
+wall 425 205 425 5
+wall 425 295 425 495
+wall 725 200 725 475
+wall 850 325 850 600
+wall 650 325 650 450
+wall 800 100 975 100
+gate 425 205 425 295 1
+switch 150 550 1
+piece mirror M 125 75 172.5  200 150 45
+piece mirror R 200 450 30  200 450 135
+piece mirror M 825 50 30  50 450 45
+piece mirror R 50 250 0  50 250 135
+piece split M 675 500 22.5  300 250 45
+piece mirror R 300 550 45  300 550 135
+piece mirror M 300 50 127.5  550 250 135
+target 550 50 W

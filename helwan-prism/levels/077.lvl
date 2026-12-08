@@ -1,0 +1,23 @@
+name Amber Needle
+tip Feed the switch and keep the beam going.
+time 137
+charge 0.5
+source 250 50 90
+wall 700 205 700 5
+wall 700 295 700 495
+wall 525 150 625 150
+wall 600 650 750 650
+wall 850 50 975 50
+wall 575 475 575 625
+wall 50 650 300 650
+wall 75 475 250 475
+wall 325 50 325 200
+gate 700 205 700 295 1
+switch 250 550 1
+piece mirror M 775 400 150  250 400 135
+piece mirror M 800 500 157.5  50 400 45
+piece mirror M 475 125 67.5  50 250 135
+piece split M 650 525 22.5  450 250 45
+piece mirror M 125 100 15  450 550 135
+piece mirror M 350 400 172.5  950 250 45
+target 950 500 W

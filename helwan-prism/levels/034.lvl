@@ -1,0 +1,15 @@
+name Frozen Compass
+tip Mind the glass: some targets only take one colour.
+time 73
+charge 0.5
+source 950 300 180
+wall 200 600 300 600
+wall 375 100 500 100
+wall 175 325 175 425
+wall 625 350 875 350
+wall 700 425 700 675
+filter 175 10 175 90 R
+piece mirror M 875 200 60  300 300 45
+piece mirror R 300 50 135  300 50 45
+target 50 50 R
+target 300 200 W

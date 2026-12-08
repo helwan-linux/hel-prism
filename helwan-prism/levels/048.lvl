@@ -1,0 +1,17 @@
+name Broken Labyrinth
+tip Find the path, then wait for the shutters.
+time 127
+charge 1
+source 350 50 90
+wall 225 550 325 550
+wall 600 50 600 250
+wall 225 250 225 350
+wall 425 600 525 600
+wall 425 475 650 475
+shutter -5 350 105 350 140 0 6 270
+shutter 575 245 575 355 0 140 6 315
+piece mirror R 350 300 135  350 300 45
+piece mirror R 800 300 120  800 300 45
+piece mirror R 800 650 30  800 650 135
+piece mirror R 50 650 165  50 650 45
+target 50 50 W

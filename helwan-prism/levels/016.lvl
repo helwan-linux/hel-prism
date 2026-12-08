@@ -1,0 +1,19 @@
+name Silent Corridor
+tip Split the beam: every target must shine at once.
+time 167
+charge 0.5
+source 550 650 270
+wall 775 275 925 275
+wall 775 50 775 175
+wall 375 450 375 575
+wall 175 450 175 650
+wall 225 475 325 475
+piece mirror M 325 175 75  550 50 45
+piece mirror R 250 50 15  250 50 135
+piece mirror M 700 625 112.5  250 350 45
+piece split R 800 350 90  800 350 45
+piece mirror M 50 575 22.5  800 550 135
+piece mirror R 450 550 75  450 550 45
+piece mirror M 150 50 0  950 350 45
+target 450 150 W
+target 950 600 W

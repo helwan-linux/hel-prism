@@ -1,0 +1,15 @@
+name Amber Labyrinth
+tip Find the path, then wait for the shutters.
+time 127
+charge 1
+source 250 650 270
+wall 625 175 900 175
+wall 200 175 350 175
+wall 75 350 75 575
+shutter 525 295 525 405 0 140 6 180
+shutter 195 500 305 500 140 0 9 90
+piece mirror M 600 425 0  250 350 135
+piece mirror R 800 350 135  800 350 45
+piece mirror M 375 625 75  800 550 45
+piece mirror R 950 550 15  950 550 135
+target 950 300 W

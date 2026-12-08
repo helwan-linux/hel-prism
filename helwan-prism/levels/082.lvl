@@ -1,0 +1,16 @@
+name Twisted Crown
+tip Old tricks, welded together.
+time 63
+charge 0.5
+source 50 250 0
+wall 500 650 750 650
+wall 200 375 200 475
+wall 450 300 450 425
+portal 700 400 350 500
+bomb 500 50
+bomb 500 450
+bomb 700 100
+piece mirror M 275 475 0  700 250 45
+piece mirror R 350 650 15  350 650 135
+target 150 650 W
+target 400 250 W

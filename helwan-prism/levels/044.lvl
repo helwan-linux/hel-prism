@@ -1,0 +1,17 @@
+name Twisted Labyrinth
+tip Find the path, then wait for the shutters.
+time 109
+charge 1
+source 50 200 0
+wall 775 500 775 600
+wall 425 175 425 300
+wall 325 475 425 475
+wall 750 100 875 100
+wall 175 400 175 650
+wall 275 500 275 625
+shutter 195 125 305 125 140 0 8 315
+shutter 495 175 605 175 140 0 9 90
+piece mirror M 675 175 105  250 200 135
+piece mirror R 250 50 90  250 50 135
+piece mirror M 450 125 142.5  550 50 45
+target 550 300 W

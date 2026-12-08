@@ -1,0 +1,17 @@
+name Golden Harbor
+tip In one ring, out of the other, same direction.
+time 103
+charge 0.5
+source 50 600 0
+wall 475 375 475 575
+wall 675 525 900 525
+wall 550 50 825 50
+wall 600 625 725 625
+wall 100 225 200 225
+wall 575 125 725 125
+portal 950 50 400 600
+piece mirror M 825 425 120  300 600 135
+piece mirror M 100 175 127.5  300 250 135
+piece mirror M 525 125 75  950 250 135
+piece mirror M 875 150 120  400 100 45
+target 150 100 W

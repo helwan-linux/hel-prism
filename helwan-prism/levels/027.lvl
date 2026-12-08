@@ -1,0 +1,24 @@
+name Frozen Orchard
+tip Each colour has its own road.
+time 201
+charge 0.5
+source 750 50 90
+wall 600 450 700 450
+wall 350 650 575 650
+wall 825 50 825 225
+wall 200 575 475 575
+wall 450 125 675 125
+wall 250 200 250 300
+wall 400 50 650 50
+piece mirror M 625 175 90  750 600 45
+piece mirror M 675 600 7.5  950 600 135
+piece mirror M 875 225 150  950 350 45
+piece prism M 50 75 67.5  600 350 0
+piece mirror M 525 525 67.5  450 500 157.5
+piece mirror M 250 650 37.5  150 500 45
+piece mirror M 875 75 0  300 350 45
+piece mirror M 650 250 112.5  400 150 22.5
+piece mirror M 125 650 112.5  50 150 135
+target 150 50 R
+target 300 50 G
+target 50 500 B

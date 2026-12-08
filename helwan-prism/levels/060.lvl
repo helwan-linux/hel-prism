@@ -1,0 +1,20 @@
+name BOSS - Minefield
+tip One careless turn and it blows.
+time 105
+charge 0.5
+source 800 650 270
+wall 450 500 450 650
+wall 375 50 375 175
+wall 525 475 625 475
+bomb 550 50
+bomb 350 500
+bomb 450 400
+bomb 200 600
+bomb 950 500
+bomb 650 200
+bomb 950 600
+piece mirror M 900 425 60  800 50 135
+piece mirror R 950 50 90  950 50 45
+piece mirror M 175 400 120  950 300 135
+piece mirror R 200 300 105  200 300 45
+target 200 50 W

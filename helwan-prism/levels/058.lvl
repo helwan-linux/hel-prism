@@ -1,0 +1,23 @@
+name Frozen Lantern
+tip One careless turn and it blows.
+time 105
+charge 0.5
+source 950 200 180
+wall 425 650 650 650
+wall 675 500 825 500
+wall 250 150 400 150
+wall 50 150 50 350
+wall 550 175 550 300
+wall 125 450 250 450
+bomb 600 350
+bomb 450 500
+bomb 850 100
+bomb 550 50
+bomb 850 300
+bomb 500 150
+bomb 600 250
+piece mirror M 350 425 127.5  750 200 135
+piece mirror R 750 400 75  750 400 45
+piece mirror M 700 125 172.5  900 400 45
+piece mirror R 900 600 75  900 600 135
+target 350 600 W

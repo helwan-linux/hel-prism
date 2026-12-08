@@ -1,0 +1,16 @@
+name Golden Labyrinth
+tip Find the path, then wait for the shutters.
+time 109
+charge 1
+source 50 150 0
+wall 450 125 450 400
+wall 875 375 875 500
+wall 75 225 300 225
+wall 200 575 325 575
+wall 700 175 700 425
+shutter 95 525 205 525 140 0 8 315
+shutter 250 395 250 505 0 140 6 270
+piece mirror R 350 150 150  350 150 45
+piece mirror R 350 450 75  350 450 135
+piece mirror R 150 450 15  150 450 135
+target 150 600 W

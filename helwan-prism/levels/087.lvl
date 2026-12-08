@@ -1,0 +1,21 @@
+name Hollow Crown
+tip Old tricks, welded together.
+time 189
+charge 0.5
+source 950 100 180
+wall 925 250 925 500
+wall 625 50 725 50
+wall 125 375 225 375
+portal 650 650 150 500
+piece mirror M 950 175 135  450 100 135
+piece mirror M 325 650 112.5  450 650 45
+piece mirror M 175 300 90  550 500 135
+piece prism M 700 575 75  550 350 0
+piece mirror M 725 475 37.5  300 100 22.5
+piece mirror M 625 475 120  50 100 135
+piece mirror M 675 375 22.5  550 200 45
+piece mirror M 250 575 67.5  700 200 157.5
+piece mirror M 300 425 142.5  850 200 45
+target 50 350 R
+target 150 200 G
+target 850 350 B

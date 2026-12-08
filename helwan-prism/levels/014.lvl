@@ -1,0 +1,16 @@
+name Hidden Corridor
+tip Split the beam: every target must shine at once.
+time 149
+charge 0.5
+source 400 50 90
+wall 200 400 300 400
+wall 875 525 975 525
+wall 925 200 925 300
+piece mirror M 200 225 90  400 650 45
+piece mirror R 550 650 75  550 650 135
+piece split M 800 475 22.5  550 500 135
+piece mirror R 700 500 150  700 500 45
+piece mirror M 575 125 135  700 650 45
+piece mirror R 550 350 15  550 350 135
+target 850 650 W
+target 700 350 W

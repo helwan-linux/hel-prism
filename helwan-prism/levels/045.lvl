@@ -1,0 +1,19 @@
+name Hidden Labyrinth
+tip Find the path, then wait for the shutters.
+time 127
+charge 1
+source 50 600 0
+wall 325 250 500 250
+wall 300 550 550 550
+wall 425 400 600 400
+wall 125 150 300 150
+wall 375 500 475 500
+wall 75 375 200 375
+wall 300 650 500 650
+shutter 350 545 350 655 0 140 9 0
+shutter 845 225 955 225 140 0 8 270
+piece mirror M 125 525 15  650 600 135
+piece mirror M 950 525 105  650 350 135
+piece mirror M 350 375 15  900 350 135
+piece mirror M 850 425 0  900 100 45
+target 500 100 W

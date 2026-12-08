@@ -1,0 +1,21 @@
+name Crimson Needle
+tip Feed the switch and keep the beam going.
+time 119
+charge 0.5
+source 50 350 0
+wall 750 155 750 -45
+wall 750 245 750 395
+wall 100 200 275 200
+wall 50 75 50 175
+wall 325 600 600 600
+wall 875 375 975 375
+wall 150 550 300 550
+wall 425 100 525 100
+gate 750 155 750 245 1
+switch 800 450 1
+piece mirror M 500 450 52.5  350 350 135
+piece mirror M 900 625 157.5  350 200 135
+piece split M 625 100 67.5  600 200 45
+piece mirror M 700 300 22.5  600 450 45
+piece mirror M 250 600 45  900 200 135
+target 900 50 W

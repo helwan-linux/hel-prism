@@ -1,0 +1,23 @@
+name Silent Lantern
+tip One careless turn and it blows.
+time 87
+charge 0.5
+source 350 650 270
+wall 100 450 225 450
+wall 825 275 825 400
+wall 200 100 200 375
+wall 300 200 300 400
+wall 750 100 750 275
+wall 525 200 525 300
+wall 100 500 200 500
+bomb 450 550
+bomb 600 150
+bomb 250 350
+bomb 450 350
+bomb 150 650
+bomb 700 650
+bomb 900 600
+piece mirror R 350 450 105  350 450 135
+piece mirror R 900 450 75  900 450 135
+piece mirror R 900 50 150  900 50 45
+target 700 50 W

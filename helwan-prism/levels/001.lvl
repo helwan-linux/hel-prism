@@ -1,0 +1,9 @@
+name First Light
+tip Bolted mirrors only turn. Guide the beam around the wall.
+time 90
+source 50 350 0
+wall 500 200 500 700
+piece mirror R 300 350 0    300 350 135
+piece mirror R 300 125 90   300 125 135
+piece mirror R 700 125 0    700 125 45
+target 700 550 W

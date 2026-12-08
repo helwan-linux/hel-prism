@@ -1,0 +1,13 @@
+name Hollow Compass
+tip Mind the glass: some targets only take one colour.
+time 73
+charge 0.5
+source 950 500 180
+wall 650 125 800 125
+wall 325 175 500 175
+wall 450 550 650 550
+filter 425 210 425 290 B
+piece mirror M 950 100 37.5  250 500 45
+piece mirror R 250 250 0  250 250 135
+target 600 250 B
+target 250 400 W

@@ -1,0 +1,18 @@
+name Twisted Harbor
+tip In one ring, out of the other, same direction.
+time 103
+charge 0.5
+source 50 350 0
+wall 225 500 375 500
+wall 875 400 875 550
+wall 625 575 750 575
+wall 600 100 700 100
+wall 525 50 675 50
+wall 375 225 625 225
+wall 50 50 50 200
+portal 750 350 450 450
+piece mirror R 300 350 45  300 350 135
+piece mirror R 300 150 45  300 150 135
+piece mirror R 750 150 135  750 150 45
+piece mirror R 450 650 90  450 650 135
+target 250 650 W

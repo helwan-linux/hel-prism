@@ -1,0 +1,23 @@
+name BOSS - Twins
+tip Split the beam: every target must shine at once.
+time 241
+charge 1
+source 950 550 180
+wall 125 650 300 650
+wall 275 600 425 600
+wall 525 150 525 275
+wall 100 225 200 225
+shutter 895 225 1005 225 140 0 5 90
+piece mirror M 125 575 30  600 550 45
+piece mirror M 875 625 135  600 400 135
+piece mirror M 850 175 60  950 400 135
+piece mirror M 425 650 135  950 50 45
+piece split M 75 425 120  650 50 135
+piece mirror M 525 550 150  650 250 45
+piece mirror M 125 325 52.5  800 250 45
+piece split M 125 150 82.5  450 50 135
+piece mirror M 550 650 105  450 350 135
+piece mirror M 875 275 97.5  250 350 45
+target 800 650 W
+target 250 200 W
+target 150 50 W

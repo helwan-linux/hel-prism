@@ -1,0 +1,12 @@
+name The Lock
+tip The gate stays open only while its switch has light.
+time 90
+source 50 600 0
+wall 700 0 700 300
+gate 700 300 700 400 1
+wall 700 400 700 700
+switch 400 100 1
+piece mirror M 450 600 0    200 600 135
+piece mirror M 550 600 90   200 350 135
+piece split M 850 600 0     400 350 135
+target 900 350 W

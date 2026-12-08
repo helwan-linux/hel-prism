@@ -1,0 +1,21 @@
+name Twisted Needle
+tip Feed the switch and keep the beam going.
+time 137
+charge 0.5
+source 50 500 0
+wall 755 175 555 175
+wall 845 175 1045 175
+wall 525 200 525 475
+wall 275 275 475 275
+wall 950 375 950 475
+wall 875 375 875 625
+wall 200 425 400 425
+gate 755 175 845 175 1
+switch 600 450 1
+piece mirror M 950 250 52.5  350 500 45
+piece mirror M 200 350 45  350 650 45
+piece mirror M 200 575 157.5  800 650 135
+piece split M 225 200 97.5  800 250 45
+piece mirror M 50 175 90  600 250 135
+piece mirror M 275 375 127.5  800 100 45
+target 650 100 W

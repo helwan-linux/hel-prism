@@ -1,0 +1,17 @@
+name Broken Compass
+tip Mind the glass: some targets only take one colour.
+time 73
+charge 0.5
+source 950 500 180
+wall 400 150 400 425
+wall 775 100 775 200
+wall 825 200 975 200
+wall 475 150 725 150
+wall 650 300 650 450
+wall 125 250 125 500
+wall 850 250 850 425
+filter 475 10 475 90 B
+piece mirror M 75 300 150  250 500 45
+piece mirror M 750 350 52.5  250 50 135
+target 700 50 B
+target 250 300 W

@@ -1,0 +1,23 @@
+name Hidden Needle
+tip Feed the switch and keep the beam going.
+time 155
+charge 0.5
+source 300 650 270
+wall 855 350 655 350
+wall 945 350 1145 350
+wall 225 200 325 200
+wall 575 125 775 125
+wall 550 275 800 275
+wall 50 425 50 550
+wall 400 200 400 375
+wall 525 75 625 75
+gate 855 350 945 350 1
+switch 450 100 1
+piece mirror M 900 650 60  300 300 45
+piece mirror R 150 300 30  150 300 135
+piece mirror M 175 575 157.5  150 500 45
+piece split R 650 500 165  650 500 45
+piece mirror M 800 200 90  650 650 135
+piece mirror R 450 650 75  450 650 45
+piece mirror M 750 400 165  900 500 135
+target 900 200 W

@@ -1,0 +1,15 @@
+name Frozen Harbor
+tip In one ring, out of the other, same direction.
+time 103
+charge 0.5
+source 300 50 90
+wall 700 300 900 300
+wall 325 625 475 625
+wall 475 500 700 500
+wall 275 550 425 550
+portal 900 100 400 450
+piece mirror M 375 150 7.5  300 250 45
+piece mirror M 550 350 90  650 250 135
+piece mirror M 900 575 52.5  650 100 135
+piece mirror M 275 350 45  750 450 45
+target 750 650 W

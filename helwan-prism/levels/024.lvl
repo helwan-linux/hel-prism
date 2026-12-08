@@ -1,0 +1,17 @@
+name Broken Orchard
+tip Each colour has its own road.
+time 129
+charge 0.5
+source 150 650 270
+wall 50 225 50 500
+wall 625 125 625 300
+wall 225 375 225 550
+wall 275 200 275 300
+piece mirror M 900 325 22.5  150 150 135
+piece mirror R 450 150 75  450 150 45
+piece prism M 575 175 45  450 350 0
+piece mirror R 650 550 82.5  650 550 22.5
+piece mirror M 775 150 45  300 500 112.5
+target 950 550 R
+target 450 500 G
+target 300 650 B

@@ -1,0 +1,23 @@
+name Golden Mirage
+tip Everything you learned, and spare parts to fool you.
+time 151
+charge 0.5
+source 850 50 90
+wall 525 255 525 105
+wall 525 345 525 545
+wall 125 400 125 525
+wall 225 100 225 300
+wall 275 100 275 250
+gate 525 255 525 345 1
+switch 200 50 1
+piece mirror R 850 300 30  850 300 135
+piece split R 650 300 135  650 300 45
+piece mirror R 650 50 15  650 50 45
+piece mirror R 400 300 105  400 300 135
+piece prism M 125 300 135  400 500 0
+piece mirror R 550 650 157.5  550 650 22.5
+piece mirror R 250 650 127.5  250 650 157.5
+piece split M 950 525 135
+target 850 650 R
+target 400 650 G
+target 50 650 B

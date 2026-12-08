@@ -1,0 +1,21 @@
+name Hidden Lantern
+tip One careless turn and it blows.
+time 87
+charge 0.5
+source 950 400 180
+wall 275 200 375 200
+wall 575 300 575 500
+wall 150 300 375 300
+wall 650 450 650 625
+wall 175 350 400 350
+bomb 900 100
+bomb 500 650
+bomb 200 400
+bomb 500 400
+bomb 50 350
+bomb 450 100
+bomb 750 650
+piece mirror R 750 400 75  750 400 45
+piece mirror R 750 250 150  750 250 45
+piece mirror R 50 250 165  50 250 45
+target 50 100 W

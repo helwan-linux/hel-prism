@@ -1,0 +1,14 @@
+name Frozen Labyrinth
+tip Find the path, then wait for the shutters.
+time 109
+charge 1
+source 50 200 0
+wall 75 325 75 575
+wall 650 325 650 600
+wall 875 400 875 500
+shutter 275 145 275 255 0 140 9 0
+shutter 725 595 725 705 0 140 9 225
+piece mirror M 175 425 75  500 200 45
+piece mirror M 325 600 0  500 650 45
+piece mirror M 150 600 15  950 650 135
+target 950 150 W

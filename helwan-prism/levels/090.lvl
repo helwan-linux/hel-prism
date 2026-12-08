@@ -1,0 +1,22 @@
+name BOSS - Alloys
+tip Old tricks, welded together.
+time 153
+charge 0.5
+source 50 100 0
+wall 275 605 275 555
+wall 275 695 275 895
+wall 875 325 875 500
+wall 700 225 800 225
+wall 175 225 375 225
+gate 275 605 275 695 1
+switch 800 550 1
+piece mirror M 525 275 157.5  650 100 45
+piece split M 400 300 90  650 350 45
+piece mirror M 125 375 172.5  800 350 45
+piece mirror M 675 600 120  650 500 135
+piece prism M 525 625 7.5  500 500 0
+piece mirror M 725 50 37.5  350 650 157.5
+piece mirror M 850 150 90  300 300 22.5
+target 200 650 R
+target 200 500 G
+target 150 300 B

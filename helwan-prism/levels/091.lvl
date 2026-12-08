@@ -1,0 +1,22 @@
+name Amber Mirage
+tip Everything you learned, and spare parts to fool you.
+time 133
+charge 0.5
+source 50 550 0
+wall 650 55 650 -145
+wall 650 145 650 345
+wall 350 225 350 400
+wall 225 375 225 475
+wall 625 650 775 650
+gate 650 55 650 145 1
+switch 900 650 1
+piece mirror M 200 225 82.5  750 550 135
+piece split M 50 450 142.5  750 250 135
+piece mirror M 450 275 37.5  900 250 45
+piece mirror M 425 350 172.5  750 100 45
+piece split M 300 425 22.5  550 100 135
+piece mirror M 650 400 97.5  550 650 135
+piece mirror M 275 225 172.5
+piece split M 875 75 165
+target 50 650 W
+target 100 100 W

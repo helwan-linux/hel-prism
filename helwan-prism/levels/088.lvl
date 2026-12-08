@@ -1,0 +1,22 @@
+name Crimson Crown
+tip Old tricks, welded together.
+time 207
+charge 0.5
+source 500 650 270
+wall 725 625 850 625
+wall 950 50 950 175
+wall 200 100 200 300
+wall 350 500 450 500
+piece mirror R 500 50 120  500 50 45
+piece mirror R 300 50 45  300 50 135
+piece split R 300 250 135  300 250 45
+piece mirror R 700 250 150  700 250 45
+piece mirror R 700 400 105  700 400 45
+piece split R 300 400 165  300 400 45
+piece mirror R 600 400 165  600 400 45
+piece mirror R 600 550 90  600 550 45
+piece mirror R 300 600 15  300 600 135
+piece mirror R 100 600 150  100 600 45
+target 950 400 W
+target 800 550 W
+target 100 250 W

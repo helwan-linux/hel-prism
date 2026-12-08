@@ -1,0 +1,16 @@
+name Lonely Corridor
+tip Split the beam: every target must shine at once.
+time 113
+charge 0.5
+source 300 50 90
+wall 700 75 700 250
+wall 275 525 275 675
+wall 350 175 550 175
+wall 175 400 175 525
+wall 525 425 525 675
+piece mirror M 450 425 127.5  300 300 45
+piece mirror M 325 450 142.5  600 300 45
+piece split M 225 425 105  600 450 45
+piece mirror M 175 125 60  850 450 45
+target 850 650 W
+target 600 600 W

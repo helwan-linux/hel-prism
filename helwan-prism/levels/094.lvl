@@ -1,0 +1,23 @@
+name Hollow Mirage
+tip Everything you learned, and spare parts to fool you.
+time 133
+charge 0.5
+source 450 50 90
+wall 675 325 675 475
+wall 175 475 325 475
+wall 950 325 950 425
+wall 75 150 300 150
+wall 775 100 925 100
+wall 125 325 225 325
+filter 375 360 375 440 G
+portal 150 550 700 100
+piece mirror M 550 500 97.5  450 550 135
+piece mirror R 550 100 60  550 100 135
+piece split M 725 550 82.5  550 250 45
+piece mirror R 800 250 105  800 250 45
+piece mirror M 350 150 67.5  800 650 135
+piece mirror R 550 400 90  550 400 135
+piece mirror M 900 525 165
+piece split M 125 50 105
+target 300 650 W
+target 200 400 G

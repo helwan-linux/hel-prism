@@ -1,0 +1,22 @@
+name Golden Orchard
+tip Each colour has its own road.
+time 219
+charge 0.5
+source 50 550 0
+wall 575 100 825 100
+wall 250 600 525 600
+wall 625 400 800 400
+wall 350 125 500 125
+piece mirror M 925 575 52.5  200 550 135
+piece mirror R 200 150 165  200 150 45
+piece mirror M 575 575 37.5  50 150 135
+piece mirror R 50 350 120  50 350 45
+piece prism M 350 250 157.5  500 350 0
+piece mirror R 650 200 97.5  650 200 157.5
+piece mirror M 925 500 82.5  900 200 135
+piece mirror R 850 350 150  850 350 45
+piece mirror M 475 225 7.5  650 500 67.5
+piece mirror R 650 650 165  650 650 135
+target 900 50 R
+target 850 650 G
+target 200 650 B

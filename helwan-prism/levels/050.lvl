@@ -1,0 +1,19 @@
+name BOSS - Clockwork
+tip Find the path, then wait for the shutters.
+time 127
+charge 1
+source 650 50 90
+wall 950 400 950 525
+wall 100 375 350 375
+wall 475 325 725 325
+wall 400 450 400 550
+wall 300 200 500 200
+wall 900 500 900 675
+wall 750 250 975 250
+shutter 195 175 305 175 140 0 8 90
+shutter 595 150 705 150 140 0 7 0
+piece mirror M 425 50 157.5  650 250 135
+piece mirror M 800 300 60  250 250 45
+piece mirror M 725 450 112.5  250 100 45
+piece mirror M 850 100 45  50 100 135
+target 50 350 W

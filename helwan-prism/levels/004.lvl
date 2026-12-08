@@ -1,0 +1,10 @@
+name Crossed Rainbow
+tip The prism breaks white light. Red wants to be low, blue high.
+time 120
+source 50 350 0
+piece prism M 150 600 0     300 350 0
+piece mirror M 150 100 90   450 200 0
+piece mirror M 250 100 45   450 500 0
+target 850 600 R
+target 850 100 B
+target 900 350 G

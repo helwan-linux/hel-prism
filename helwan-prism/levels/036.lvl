@@ -1,0 +1,18 @@
+name Golden Compass
+tip Mind the glass: some targets only take one colour.
+time 91
+charge 0.5
+source 50 450 0
+wall 250 250 250 375
+wall 500 500 650 500
+wall 475 175 750 175
+wall 300 50 300 300
+wall 725 650 925 650
+wall 675 550 825 550
+wall 875 300 875 400
+filter 360 175 440 175 G
+piece mirror M 475 50 142.5  800 450 135
+piece mirror R 800 300 150  800 300 45
+piece mirror M 175 350 150  400 300 45
+target 400 50 G
+target 600 300 W

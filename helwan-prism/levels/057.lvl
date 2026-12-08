@@ -1,0 +1,22 @@
+name Crimson Lantern
+tip One careless turn and it blows.
+time 105
+charge 0.5
+source 450 50 90
+wall 350 350 350 500
+wall 125 475 125 675
+wall 900 425 900 625
+wall 875 150 975 150
+wall 400 225 400 375
+bomb 750 250
+bomb 350 50
+bomb 900 50
+bomb 650 50
+bomb 550 600
+bomb 750 400
+bomb 850 500
+piece mirror R 450 500 135  450 500 45
+piece mirror R 650 500 75  650 500 135
+piece mirror R 650 150 15  650 150 45
+piece mirror R 250 150 15  250 150 135
+target 250 350 W

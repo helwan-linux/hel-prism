@@ -1,0 +1,24 @@
+name Lonely Lantern
+tip One careless turn and it blows.
+time 105
+charge 0.5
+source 550 650 270
+wall 375 400 475 400
+wall 325 375 325 600
+wall 850 325 975 325
+wall 500 100 650 100
+wall 950 475 950 675
+wall 675 175 675 350
+wall 700 375 925 375
+bomb 50 400
+bomb 400 500
+bomb 750 200
+bomb 550 50
+bomb 650 600
+bomb 200 600
+bomb 800 450
+piece mirror R 550 200 105  550 200 45
+piece mirror R 250 200 15  250 200 135
+piece mirror R 250 500 45  250 500 135
+piece mirror R 100 500 60  100 500 135
+target 100 650 W

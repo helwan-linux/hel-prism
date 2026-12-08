@@ -1,0 +1,13 @@
+name The Guillotine
+tip The target needs 2 full seconds of light. Is the short way the way?
+time 100
+charge 2.0
+source 50 350 0
+shutter 350 270 350 430 0 150 3 0
+shutter 650 270 650 430 0 150 3 90
+shutter 500 40 500 160 0 150 8 0
+piece mirror M 100 600 0    200 350 135
+piece mirror M 250 600 90   200 100 135
+piece mirror M 750 600 0    800 100 45
+piece mirror M 900 600 90   800 350 45
+target 925 350 W

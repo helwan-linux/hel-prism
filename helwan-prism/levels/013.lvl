@@ -1,0 +1,18 @@
+name Twisted Corridor
+tip Split the beam: every target must shine at once.
+time 113
+charge 0.5
+source 50 250 0
+wall 225 525 225 675
+wall 150 375 250 375
+wall 50 450 50 600
+wall 625 175 850 175
+wall 275 525 275 625
+wall 900 225 900 325
+wall 75 175 325 175
+piece mirror R 500 250 90  500 250 45
+piece mirror R 500 650 15  500 650 45
+piece split R 700 650 0  700 650 135
+piece mirror R 700 400 15  700 400 135
+target 850 400 W
+target 900 650 W

@@ -1,0 +1,23 @@
+name Frozen Needle
+tip Feed the switch and keep the beam going.
+time 137
+charge 0.5
+source 950 250 180
+wall 205 350 5 350
+wall 295 350 345 350
+wall 125 100 125 300
+wall 925 375 925 650
+wall 200 500 200 600
+wall 475 150 600 150
+wall 550 600 650 600
+wall 125 400 125 550
+wall 350 75 350 300
+gate 205 350 295 350 1
+switch 750 550 1
+piece mirror M 75 200 15  650 250 135
+piece mirror R 650 450 45  650 450 135
+piece split M 525 550 127.5  400 450 45
+piece mirror R 400 50 45  400 50 135
+piece mirror M 850 550 75  750 50 45
+piece mirror R 250 450 165  250 450 45
+target 250 250 W

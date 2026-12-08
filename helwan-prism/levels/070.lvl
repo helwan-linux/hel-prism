@@ -1,0 +1,16 @@
+name BOSS - Wormholes
+tip In one ring, out of the other, same direction.
+time 121
+charge 0.5
+source 950 350 180
+wall 575 300 575 450
+wall 275 125 375 125
+wall 425 50 600 50
+wall 450 125 650 125
+portal 800 650 100 300
+piece mirror M 225 650 112.5  650 350 45
+piece mirror M 75 450 127.5  650 200 45
+piece mirror M 150 375 97.5  500 200 135
+piece mirror M 250 525 30  500 650 45
+piece mirror M 800 550 112.5  400 300 45
+target 400 450 W

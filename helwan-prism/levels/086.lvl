@@ -1,0 +1,27 @@
+name Broken Crown
+tip Old tricks, welded together.
+time 135
+charge 0.5
+source 50 500 0
+wall 700 155 700 -45
+wall 700 245 700 345
+wall 400 350 400 500
+wall 275 75 525 75
+wall 900 375 900 525
+wall 875 75 875 250
+wall 150 650 375 650
+wall 925 250 925 350
+wall 500 650 750 650
+filter 760 125 840 125 R
+gate 700 155 700 245 1
+switch 800 600 1
+bomb 50 200
+bomb 800 300
+bomb 600 600
+piece mirror M 675 475 105  250 500 135
+piece mirror R 250 200 45  250 200 135
+piece split M 175 125 7.5  600 200 45
+piece mirror R 600 400 150  600 400 45
+piece mirror M 450 525 67.5  800 400 45
+piece mirror R 800 200 45  800 200 135
+target 800 50 R

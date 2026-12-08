@@ -1,0 +1,13 @@
+name Paint Shop
+tip Glass repaints the beam. The order you visit things matters.
+time 120
+source 50 100 0
+wall 525 0 525 450
+filter 360 250 440 250 R
+filter 610 400 690 400 B
+piece mirror M 150 600 0    400 100 45
+piece mirror M 250 600 90   400 550 45
+piece mirror M 850 600 45   650 550 135
+target 250 100 W
+target 400 400 R
+target 650 175 B

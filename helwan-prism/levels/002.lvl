@@ -1,0 +1,12 @@
+name The Serpent
+tip Now you carry the mirrors. Snake between the two walls.
+time 120
+source 50 600 0
+wall 350 250 350 700
+wall 650 0 650 450
+piece mirror M 100 100 0    200 600 135
+piece mirror M 100 200 90   200 150 135
+piece mirror M 800 100 0    500 150 45
+piece mirror M 800 200 90   500 550 45
+piece mirror M 900 300 0    950 550 135
+target 950 100 W

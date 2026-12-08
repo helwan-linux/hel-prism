@@ -1,0 +1,16 @@
+name Broken Harbor
+tip In one ring, out of the other, same direction.
+time 85
+charge 0.5
+source 800 50 90
+wall 650 175 650 325
+wall 50 425 50 575
+wall 350 250 600 250
+wall 800 525 800 625
+wall 500 500 500 675
+wall 725 375 725 625
+portal 950 650 350 400
+piece mirror M 850 550 7.5  800 450 45
+piece mirror R 950 450 90  950 450 45
+piece mirror M 650 100 0  350 650 135
+target 50 650 W

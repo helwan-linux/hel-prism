@@ -1,0 +1,19 @@
+name Hidden Orchard
+tip Each colour has its own road.
+time 129
+charge 0.5
+source 650 50 90
+wall 700 450 850 450
+wall 400 150 500 150
+wall 950 325 950 500
+wall 275 575 550 575
+wall 250 375 375 375
+wall 375 300 475 300
+piece mirror M 125 375 7.5  650 650 135
+piece mirror M 350 500 142.5  200 650 45
+piece prism M 475 375 0  200 350 0
+piece mirror M 475 50 37.5  50 200 67.5
+piece mirror M 800 125 75  350 200 157.5
+target 50 50 R
+target 200 50 G
+target 750 200 B

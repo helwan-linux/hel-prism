@@ -1,0 +1,18 @@
+name Hollow Labyrinth
+tip Find the path, then wait for the shutters.
+time 127
+charge 1
+source 950 600 180
+wall 250 275 250 400
+wall 175 250 175 425
+wall 700 525 700 625
+wall 475 200 725 200
+wall 100 625 375 625
+wall 125 525 375 525
+shutter 145 125 255 125 140 0 8 225
+shutter 500 -5 500 105 0 140 5 135
+piece mirror M 175 575 60  800 600 45
+piece mirror R 800 50 165  800 50 45
+piece mirror M 375 575 45  200 50 135
+piece mirror R 200 200 0  200 200 135
+target 50 200 W

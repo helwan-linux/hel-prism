@@ -1,0 +1,14 @@
+name Wormhole
+tip The target is sealed in a vault. Walls do not stop a portal.
+time 100
+source 50 150 0
+wall 700 375 975 375
+wall 975 375 975 650
+wall 975 650 700 650
+wall 700 650 700 375
+wall 450 0 450 350
+portal 525 500 750 600
+piece mirror M 150 600 0    300 150 45
+piece mirror M 600 150 90   300 500 45
+piece mirror R 900 600 0    900 600 135
+target 900 450 W

@@ -1,0 +1,20 @@
+name Golden Needle
+tip Feed the switch and keep the beam going.
+time 137
+charge 0.5
+source 300 650 270
+wall 800 605 800 405
+wall 800 695 800 895
+wall 925 325 925 575
+wall 125 450 125 550
+wall 375 400 375 500
+wall 850 175 850 275
+gate 800 605 800 695 1
+switch 50 100 1
+piece mirror M 500 600 120  300 250 135
+piece mirror R 700 250 15  700 250 45
+piece split M 875 375 0  700 500 135
+piece mirror R 550 500 120  550 500 45
+piece mirror M 625 650 142.5  550 100 45
+piece mirror R 700 650 0  700 650 45
+target 900 650 W

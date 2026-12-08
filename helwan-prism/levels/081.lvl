@@ -1,0 +1,18 @@
+name Golden Crown
+tip Old tricks, welded together.
+time 81
+charge 0.5
+source 50 200 0
+wall 550 150 750 150
+wall 725 250 925 250
+wall 425 325 425 575
+wall 725 375 725 550
+wall 175 575 175 675
+wall 425 250 600 250
+wall 475 500 475 625
+filter 310 550 390 550 G
+piece mirror M 625 325 157.5  350 200 45
+piece split M 475 75 112.5  350 450 135
+piece mirror M 800 375 0  100 450 135
+target 100 600 W
+target 350 650 G

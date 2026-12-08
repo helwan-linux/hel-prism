@@ -1,0 +1,20 @@
+name Silent Needle
+tip Feed the switch and keep the beam going.
+time 155
+charge 0.5
+source 50 150 0
+wall 325 205 325 105
+wall 325 295 325 345
+wall 400 650 550 650
+wall 925 325 925 600
+wall 725 600 875 600
+gate 325 205 325 295 1
+switch 400 50 1
+piece mirror R 250 150 150  250 150 45
+piece mirror R 250 600 75  250 600 135
+piece mirror R 100 600 90  100 600 45
+piece split R 100 400 165  100 400 135
+piece mirror R 700 400 60  700 400 135
+piece mirror R 700 50 105  700 50 45
+piece mirror R 100 250 60  100 250 135
+target 550 250 W

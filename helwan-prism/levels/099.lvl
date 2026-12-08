@@ -1,0 +1,28 @@
+name Twisted Mirage
+tip Everything you learned, and spare parts to fool you.
+time 225
+charge 1
+source 950 500 180
+wall 175 575 300 575
+wall 775 325 875 325
+wall 600 250 725 250
+wall 125 650 225 650
+wall 550 475 550 575
+wall 625 150 825 150
+shutter 875 345 875 455 0 140 6 45
+portal 450 500 100 600
+piece mirror M 300 300 52.5  700 500 135
+piece mirror R 700 650 0  700 650 135
+piece mirror M 600 525 150  450 650 45
+piece mirror R 100 400 0  100 400 135
+piece split M 375 275 60  500 400 135
+piece mirror R 500 200 120  500 200 45
+piece split M 350 650 97.5  800 400 45
+piece mirror R 800 650 150  800 650 45
+piece mirror M 200 325 90  950 400 135
+piece mirror R 950 100 135  950 100 45
+piece split M 875 275 22.5
+piece mirror M 375 475 60
+target 250 200 W
+target 950 650 W
+target 450 100 W

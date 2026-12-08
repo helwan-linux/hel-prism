@@ -1,0 +1,18 @@
+name Lonely Mirage
+tip Everything you learned, and spare parts to fool you.
+time 79
+charge 0.5
+source 950 600 180
+wall 350 100 475 100
+wall 250 200 500 200
+wall 50 350 200 350
+wall 50 175 175 175
+filter 360 475 440 475 B
+portal 100 450 700 350
+piece mirror M 200 550 135  800 600 45
+piece mirror M 925 50 105  800 450 45
+piece mirror M 575 225 150  400 350 135
+piece split M 450 150 7.5
+piece split M 650 100 165
+target 400 600 B
+target 550 350 W

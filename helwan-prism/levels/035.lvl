@@ -1,0 +1,17 @@
+name Lonely Compass
+tip Mind the glass: some targets only take one colour.
+time 91
+charge 0.5
+source 150 50 90
+wall 675 475 675 600
+wall 800 75 975 75
+wall 175 600 300 600
+wall 600 50 600 250
+wall 725 325 725 525
+wall 425 650 575 650
+filter 300 460 300 540 R
+piece mirror M 475 500 97.5  150 350 45
+piece mirror M 875 300 150  400 350 45
+piece mirror M 725 100 0  400 500 135
+target 200 500 R
+target 300 350 W

@@ -1,0 +1,15 @@
+name Hidden Harbor
+tip In one ring, out of the other, same direction.
+time 121
+charge 0.5
+source 50 600 0
+wall 550 325 550 575
+wall 400 375 400 600
+wall 500 625 725 625
+portal 450 50 700 300
+piece mirror M 700 125 165  250 600 135
+piece mirror R 250 200 120  250 200 45
+piece mirror M 175 425 127.5  50 200 45
+piece mirror R 50 50 45  50 50 135
+piece mirror M 75 300 30  850 300 135
+target 850 150 W

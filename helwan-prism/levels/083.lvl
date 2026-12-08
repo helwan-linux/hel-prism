@@ -1,0 +1,21 @@
+name Hidden Crown
+tip Old tricks, welded together.
+time 137
+charge 1
+source 50 550 0
+wall 655 275 455 275
+wall 745 275 945 275
+wall 125 50 125 325
+wall 125 425 400 425
+wall 325 350 425 350
+wall 75 175 75 300
+gate 655 275 745 275 1
+switch 850 650 1
+shutter 825 145 825 255 0 140 6 90
+portal 950 200 300 200
+piece mirror R 700 550 60  700 550 135
+piece split R 700 350 0  700 350 135
+piece mirror R 850 350 105  850 350 45
+piece mirror R 700 200 60  700 200 135
+piece mirror R 450 200 45  450 200 135
+target 450 50 W

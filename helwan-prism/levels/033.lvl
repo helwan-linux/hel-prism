@@ -1,0 +1,14 @@
+name Crimson Compass
+tip Mind the glass: some targets only take one colour.
+time 73
+charge 0.5
+source 50 250 0
+wall 475 275 650 275
+wall 275 425 275 600
+wall 750 600 875 600
+wall 850 100 975 100
+filter 675 610 675 690 Y
+piece mirror R 400 250 135  400 250 45
+piece mirror R 400 650 90  400 650 45
+target 950 650 Y
+target 200 250 W

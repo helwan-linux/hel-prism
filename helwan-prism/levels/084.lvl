@@ -1,0 +1,19 @@
+name Amber Crown
+tip Old tricks, welded together.
+time 135
+charge 0.5
+source 500 650 270
+wall 75 575 250 575
+wall 725 150 850 150
+wall 175 100 175 275
+wall 675 575 900 575
+wall 300 450 475 450
+portal 150 500 900 500
+piece mirror M 75 50 157.5  500 500 45
+piece mirror R 600 500 135  600 500 45
+piece split M 125 625 0  600 250 135
+piece mirror R 850 250 165  850 250 45
+piece mirror M 225 200 15  850 400 135
+piece mirror R 600 50 30  600 50 135
+target 250 400 W
+target 950 50 W

@@ -1,0 +1,14 @@
+name Twisted Compass
+tip Mind the glass: some targets only take one colour.
+time 91
+charge 0.5
+source 950 600 180
+wall 675 175 950 175
+wall 700 425 975 425
+wall 450 125 650 125
+filter 260 150 340 150 B
+piece mirror M 750 225 67.5  600 600 45
+piece mirror M 50 100 37.5  600 250 45
+piece mirror M 750 500 105  300 250 45
+target 300 50 B
+target 600 400 W

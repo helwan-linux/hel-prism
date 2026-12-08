@@ -1,0 +1,20 @@
+name Twisted Lantern
+tip One careless turn and it blows.
+time 87
+charge 0.5
+source 650 650 270
+wall 550 100 700 100
+wall 775 175 775 275
+wall 925 50 925 300
+wall 200 225 350 225
+bomb 400 150
+bomb 750 600
+bomb 400 500
+bomb 150 250
+bomb 150 50
+bomb 900 650
+bomb 900 400
+piece mirror R 650 400 15  650 400 45
+piece mirror R 500 400 30  500 400 135
+piece mirror R 500 600 0  500 600 135
+target 200 600 W
